@@ -1,5 +1,5 @@
 //
-// Created by Guilhem & Alec on 09/01/2025.
+// Created by Guilhem Carmouze & teammate on 09/01/2025.
 //
 
 #include "image_process.h"

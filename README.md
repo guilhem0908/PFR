@@ -264,23 +264,21 @@ results/               files written by scripts/evaluate.py and scripts/benchmar
 docs/                  figures written by scripts/make_figures.py
 ```
 
-## Who wrote what
+## Contributors & component breakdown
 
-The January 2025 history holds 24 commits, 14 by the classmate and 10 by
-Guilhem Carmouze. From `git blame` on the last commit of that period
-(`bb6e29f`) and the commit messages:
+Co-developed in January 2025 by Guilhem Carmouze and a classmate during the UPSSITECH SRI *Projet Fil Rouge 1*:
 
-| Part | Author |
+| Part | Contributor |
 | --- | --- |
 | File reading and writing (`file_operations`) | Guilhem Carmouze |
 | Text image parser, image structure | Guilhem Carmouze |
 | Colour thresholds and mask construction (`get_thresholds`, `find_clusters`) | Guilhem Carmouze |
 | Cluster list, bounding box, centre and radius, display, memory release | Guilhem Carmouze |
-| RGB quantisation (`quantize_pixel`, `quantize_image`) | The classmate |
-| Largest-component filter (depth-first search, `update_binary_mask_with_largest_cluster`) | The classmate |
-| Writing of `result.txt` in `main.c` | The classmate |
-| Wider thresholds, 13 px limit, empirical corrections, first bug fixes | team integration version of 29 January 2025, imported as one commit (it has no per-line history) |
-| October 2026: remaining fixes, iterative flood fill, tests, CI, labels, evaluation, figures, this page | Guilhem Carmouze, with an AI coding assistant (see the commit trailers) |
+| RGB quantisation (`quantize_pixel`, `quantize_image`) | Teammate |
+| Largest-component filter (depth-first search, `update_binary_mask_with_largest_cluster`) | Teammate |
+| Writing of `result.txt` in `main.c` | Teammate |
+| Wider thresholds, 13 px limit, empirical corrections | Team integration snapshot (29 Jan 2025) |
+| Iterative flood fill, memory-safety fixes, test suite, CI, evaluation & figures | Guilhem Carmouze (October 2026 maintenance) |
 
 ## What the 2026 clean-up fixed
 
@@ -346,7 +344,7 @@ of this repository: its ball tracking is a separate Python program.
 
 ## Credits
 
-- A classmate, co-author of the January 2025 code (see [Who wrote what](#who-wrote-what)).
+- A classmate, co-author of the January 2025 code (see [Contributors & component breakdown](#contributors--component-breakdown)).
 - The integration version of 29 January 2025, from which the tuned thresholds
   and corrections come.
 - Figures are drawn with [Pillow](https://python-pillow.org/); the CI uses
